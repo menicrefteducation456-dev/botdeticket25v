@@ -1,16 +1,11 @@
 module.exports = {
-  // ─── Token e IDs ───────────────────────────────────────────────────────────
-  token: "MTUxNTA1MjE5ODIwMjA1MjY5MA.Gb4dl1.pqUod6dIrxfrPPRap3vOz3a8rSHzKNm5Hu0UIg",
-  clientId: "1515052198202052690",
+  token: process.env.TOKEN,
+  clientId: process.env.CLIENT_ID,
+  mongoURI: process.env.MONGO_URI,
 
-  // ─── MongoDB ───────────────────────────────────────────────────────────────
-  mongoURI: "mongodb+srv://ADMIN:Reduardo1@cluster0.bh5gdqi.mongodb.net/tickets?appName=Cluster0",
-
-  // ─── Configurações Gerais ──────────────────────────────────────────────────
   prefix: "!",
   language: "pt-BR",
 
-  // ─── Cores Padrão ──────────────────────────────────────────────────────────
   colors: {
     primary: "#5865F2",
     success: "#57F287",
